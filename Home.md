@@ -20,7 +20,8 @@ All the system's data will be stored in a single, shared database. The system wo
 
 The system will be written in Java under the Java standard Eclipse workspace 8 Neon IDE. We use GitHub to manage and coordinate large groups of people writing code.
 In addition, we will use Eclipse Plugin Spartanizer in order to maintain equal level of programming. 
-*What is the environment for the server?! ***
+
+*****What is the environment for the server?! *****
 
 2. Theoretical Background
 2.1 Section 1
