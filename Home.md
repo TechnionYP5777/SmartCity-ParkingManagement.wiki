@@ -56,8 +56,10 @@ This is the programmer manual: Up to you – like:
   ![](http://i66.tinypic.com/2s7id11.png)
 
 4.3.2 Features
+
 4.3.3 Management User Interface
- 
+![](http://i64.tinypic.com/2cmq813.png) 
+
 
 5. References
 •	Papers and links
