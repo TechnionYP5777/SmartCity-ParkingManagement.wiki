@@ -25,7 +25,7 @@ composed of the following screens:
 **Login screen** - The screen will contain two 'Edit Text' lines to enter the username and the password of the driver.
 There will also be two buttons: 
    One for the login, after entering the username & password.
-   The second  for the 'forgot password?' option
+   The second  for the 'forgot password?' option.
 here is a demo of our idea to this screen: 
 
 ![](http://i67.tinypic.com/52md89.png)
