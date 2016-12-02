@@ -13,7 +13,11 @@
 
 **3.2	Top-Level View**
 
-** 3.2.1 Driver User Interface **
+
+
+**3.2.1 Driver User Interface**
+
+
 
 composed of the following screens:  
 **Opening screen** - the first screen when you open the system. it will contain the logo of the project and a Sign In button which will lead to 'Login screen' and a Sign Up button which will lead to 'Registration screen'.
