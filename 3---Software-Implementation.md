@@ -11,7 +11,7 @@
 -	Driver GUI
 -	Management GUI
 
-**3.2	Top-Level View**
+**3.2	User Interfaces**
 
 
 
@@ -39,9 +39,8 @@ If the registration succeeds, we will go to the 'Main screen'.
 
 **User Details screen** - The user is going to see this page after clicking 'my details' button in the main screen. It will contain 'Edit' button which the user can change his/her details.
 
-**3.2.2 Features**
+**3.2.2 Management User Interface**
 
-**3.2.3 Management User Interface**
 ![](http://i64.tinypic.com/2cmq813.png) 
 
 
