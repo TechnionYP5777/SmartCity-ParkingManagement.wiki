@@ -14,8 +14,10 @@
 **3.2	Top-Level View**
 
 ** 3.3.1 Driver User Interface **
-composed of the following screens: 
-*  # Login screen - The screen will contain two 'Edit Text' lines to enter the username and the password of the driver.
+
+composed of the following screens:  
+1. Opening screen - the first screen when you open the system. it will contain the logo of the project and a Sign In button which will lead to 'Login screen' and a Sign Up button which will lead to 'Registeration screen' 
+2. Login screen - The screen will contain two 'Edit Text' lines to enter the username and the password of the driver.
 There will also be two buttons: 
    One for the login, after entering the username & password.
    The second  for the 'forgot password?' option
@@ -23,6 +25,12 @@ here is a demo of our idea to this screen:
 
 ![](http://i67.tinypic.com/52md89.png)
 
+if the login succeeds, the user will go to the 'Main screen'. 
+
+3. Registeration screen - This is the screen for new users who want to sign in to the system. The user will get here from the Opening screen. The user can enter his/her details: User name, first & last name, phone number, car & sticker details and perhaps several others later. 
+If the registeration succeeds, we will go to the 'Main screen'. 
+
+4.
 
 **3.3.2 Features**
 
