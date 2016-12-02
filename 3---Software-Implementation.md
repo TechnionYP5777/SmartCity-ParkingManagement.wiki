@@ -12,15 +12,10 @@
 -	Management GUI
 
 **3.2	Top-Level View**
- 
-** 3.3 Main Menu**
-  ![](http://i66.tinypic.com/2s7id11.png)
 
 ** 3.3.1 Driver User Interface **
-
-
 composed of the following screens: 
-* Login screen - The screen will contain two 'Edit Text' lines to enter the username and the password of the driver.
+*  # Login screen - The screen will contain two 'Edit Text' lines to enter the username and the password of the driver.
 There will also be two buttons: 
    One for the login, after entering the username & password.
    The second  for the 'forgot password?' option
