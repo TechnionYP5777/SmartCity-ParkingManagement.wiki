@@ -13,9 +13,9 @@
 
 **3.2	Top-Level View**
  
-**3.3 Main Menu
+**3.3 Main Menu**
 
-3.3.1 Driver User Interface **
+**3.3.1 Driver User Interface **
 
   ![](http://i66.tinypic.com/2s7id11.png)
 
