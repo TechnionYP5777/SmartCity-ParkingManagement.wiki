@@ -44,6 +44,3 @@ If the registration succeeds, we will go to the 'Main screen'.
 ![](http://i64.tinypic.com/2cmq813.png) 
 
 
-**4. References**
-•	Papers and links
-
