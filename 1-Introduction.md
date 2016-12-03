@@ -19,8 +19,7 @@ All the system's data will be stored in a single, shared database. The system wo
 The system will be written in Java under the Java standard Eclipse workspace 8 Neon IDE. We use GitHub to manage and coordinate large groups of people writing code.
 In addition, we will use Eclipse Plugin Spartanizer in order to maintain equal level of programming. 
 
-***server environment***
-currently, after consulting with experienced people , we decided to work with Parse server.
+Server Environment - currently, after consulting with experienced people , we decided to work with Parse server.
 https://parse.com/
 Because Parse is an open source server ,we need environment to run it ,we haven't decided yet which environment to take
 candidates:
