@@ -43,4 +43,6 @@ If the registration succeeds, we will go to the 'Main screen'.
 
 ![](http://i64.tinypic.com/2cmq813.png) 
 
-
+- The main screen shall show a fixed map of the Technion parking areas. The manager would be able to click each area to make actions (changing color, show specific area statistics etc.).
+- Notification center sidebar will show the automatically color changing the system will be doing.
+- Main data will appear on the screen according to client requirements and client research that will be taken in a further stage of the project. 
