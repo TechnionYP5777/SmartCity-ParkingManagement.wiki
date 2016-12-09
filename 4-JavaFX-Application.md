@@ -6,8 +6,6 @@ JavaFX is a software platform for creating and delivering desktop applications, 
 In this project we are gonna learn to write code in JavaFX and use it for making impressive user inteface for our system. We also use [JavaFX Scene Builder](http://docs.oracle.com/javase/8/scene-builder-2/release-notes/jfxsb-release_notes_2-0.htm#sthref6), which is a visual layout tool that leys user quickly design JavaFx application user interfaces using FXML file that can then be combined with a Java Project by binding the UI to our application's logic. 
 
 
-**4.2	User Interfaces**
+**4.2 How to Install ?**
 
 
-
-**3.2.1 Driver User Interface**
