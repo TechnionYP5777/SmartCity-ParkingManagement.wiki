@@ -8,5 +8,6 @@ In this project we are gonna learn to write code in JavaFX and use it for making
 
 
 **4.2 How to Install ?**
+
 1. Go to the Java SE Downloads page at [this page](http://www.oracle.com/technetwork/java/javase/downloads/) .
 2. Download the Oracle JDK 8 with JavaFX 8.n support. 
