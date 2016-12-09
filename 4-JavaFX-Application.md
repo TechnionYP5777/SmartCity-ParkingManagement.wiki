@@ -12,7 +12,7 @@ In this project we are gonna learn to write code in JavaFX and use it for making
 1. Go to the Java SE Downloads page at [this page](http://www.oracle.com/technetwork/java/javase/downloads/) .
 2. Download the Oracle JDK 8 with JavaFX support. 
 
-**4.3 Resources **
+**4.3 Resources**
 
 Use the following resources in order to learn more about JavaFX technology:
 1. Read [this page](http://docs.oracle.com/javase/8/javafx/get-started-tutorial/jfx-architecture.htm#CHDFDAFF), about understanding the JavaFX architecture.  It will give you a brief knowledge about this technology. 
