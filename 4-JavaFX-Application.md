@@ -16,4 +16,5 @@ In this project we are gonna learn to write code in JavaFX and use it for making
 
 Use the following resources in order to learn more about JavaFX technology:
 1. Read [this page](http://docs.oracle.com/javase/8/javafx/get-started-tutorial/jfx-architecture.htm#CHDFDAFF), about understanding the JavaFX architecture.  It will give you a brief knowledge about this technology. 
+
 2. If you wish to know further about JavaFX, browse [this page](http://docs.oracle.com/javase/8/javase-clienttechnologies.htm) for JavaFX tutorials and articles. 
