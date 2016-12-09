@@ -1,4 +1,3 @@
-**4. Java Fx Application**
 
 **4.1 What is JavaFX? **
 
