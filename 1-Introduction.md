@@ -21,11 +21,6 @@ In addition, we will use Eclipse Plugin Spartanizer in order to maintain equal l
 
 Server Environment - currently, after consulting with experienced people , we decided to work with Parse server.
 https://parse.com/
-Because Parse is an open source server ,we need environment to run it ,we haven't decided yet which environment to take
-candidates:
-
+Because Parse is an open source server ,we need environment to run it we chose Heroku
 Heroku:
-https://devcenter.heroku.com/articles/deploying-a-parse-server-to-heroku
-
-OpenShift:
-https://blog.openshift.com/       
+https://devcenter.heroku.com/articles/deploying-a-parse-server-to-heroku    
