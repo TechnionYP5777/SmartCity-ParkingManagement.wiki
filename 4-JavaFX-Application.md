@@ -21,3 +21,8 @@ Use the following resources in order to learn more about JavaFX technology:
 2. If you wish to know further about JavaFX, browse [this page](http://docs.oracle.com/javase/8/javase-clienttechnologies.htm) for JavaFX tutorials and articles. 
 
 3. you can use [this channel](https://www.youtube.com/watch?v=FLkOX4Eez6o&list=PL6gx4Cwl9DGBzfXLWLSYVy8EbTdpGbUIG&index=1) on YouTube for learning Java GUI design. It is highly recommended. 
+
+**4.4 Ideas which can be useful in our project**
+
+- Layout: it is possible to embed layouts, which can make it easier to create a layout with horizontal bar at the top and vertical sidebar, embedded to a main Border Pane (e.g.). [On this page](http://docs.oracle.com/javase/8/javafx/layout-tutorial/builtin_layouts.htm#JFXLY102) there are some of the most popular layouts in JavaFx.
+ 
