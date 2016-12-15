@@ -13,6 +13,8 @@ https://devcenter.heroku.com/articles/heroku-cli
 
 ![](https://s27.postimg.org/lgv6e45qr/dashboard.png)
 
+![](https://s23.postimg.org/ep2odpmhn/dashboard.png)
+
 https://pm-parse-dashboard.herokuapp.com/
 
 **5.3 API using the server**
