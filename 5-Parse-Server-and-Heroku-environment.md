@@ -1,6 +1,8 @@
 # Parse Server and Heroku environment
 as described in intro page , we've decided to use Parse server and Heroku environment.
 
+***** the MongoDB also included in Heroku environment 
+
 **5.1 add heroku to commend line**
 
 if you want to work with Heroku environment you'll need to download the cli tool from that link:
