@@ -3,6 +3,8 @@ as described in intro page , we've decided to use Parse server and Heroku enviro
 
 **5.1 add heroku to commend line**
 
+if you want to work with Heroku environment you'll need to download the cli tool from that link:
+
 https://devcenter.heroku.com/articles/heroku-cli
 
 **5.2 link for Server Dashboard**
@@ -11,7 +13,7 @@ https://pm-parse-dashboard.herokuapp.com/
 
 **5.3 API using the server**
 
-we using parse4j library communicate with the server in our java app 
+we using parse4j library communicate with the server in our java app (also add dependency on maven)
 
 link to parse4j github : https://github.com/thiagolocatelli/parse4j
 
