@@ -9,7 +9,7 @@ https://devcenter.heroku.com/articles/heroku-cli
 
 https://pm-parse-dashboard.herokuapp.com/
 
-**5.3 API using the server **
+**5.3 API using the server**
 
 we using parse4j library communicate with the server in our java app 
 
