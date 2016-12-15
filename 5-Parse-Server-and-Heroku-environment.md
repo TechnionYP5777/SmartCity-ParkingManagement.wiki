@@ -11,6 +11,8 @@ https://devcenter.heroku.com/articles/heroku-cli
 
 **5.2 link for Server Dashboard**
 
+[dashboard](https://s27.postimg.org/lgv6e45qr/dashboard.png)
+
 https://pm-parse-dashboard.herokuapp.com/
 
 **5.3 API using the server**
