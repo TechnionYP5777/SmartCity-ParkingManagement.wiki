@@ -25,6 +25,3 @@ link to parse4j github : https://github.com/thiagolocatelli/parse4j
 
 the communication is done through 2 keys :
 
-**appId:** parkingmanagment
-
-**restKey:** 2139d-231cb2-738aa
