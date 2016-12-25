@@ -20,7 +20,7 @@ In order to get the results in waling mode we will add the mode=walking to the U
 The mode parameter is optional, the default mode is driving.
 
 This is the structure of the URL:
-https://maps.googleapis.com/maps/api/distancematrix/json?units=imperial&origins=YOUR_ORIGIN&destinations=YOUR_DESTINATION&key=YOUR_API_KEY&mode=YOUR_MODE
+https://maps.googleapis.com/maps/api/distancematrix/json?units=metric&origins=YOUR_ORIGIN&destinations=YOUR_DESTINATION&key=YOUR_API_KEY&mode=YOUR_MODE
 
 **8.4 Example**
 
@@ -32,10 +32,10 @@ I got both locations via the google maps website:
 [![GOOGLE MAPS.jpg](https://s28.postimg.org/f1b0qbbwd/GOOGLE_MAPS.jpg)](https://postimg.org/image/s5gl303y1/)
 
 We will request the following:
-https://maps.googleapis.com/maps/api/distancematrix/json?units=imperial&origins=32.777211,35.021250&destinations=32.778663,35.015757&key=YOUR_API_KEY
+https://maps.googleapis.com/maps/api/distancematrix/json?units=metric&origins=32.777211,35.021250&destinations=32.778663,35.015757&key=YOUR_API_KEY
 
 And the response will be:
 
-[![REPLY.jpg](https://s28.postimg.org/4y373mz8t/REPLY.jpg)](https://postimg.org/image/llup64u09/)
+[![REPLY.jpg](https://s27.postimg.org/tuvgccqr7/REPLY.jpg)](https://postimg.org/image/ssl9tt7xr/)
 
 As you may see, the distance is 680 meters and the time is 109 seconds.
