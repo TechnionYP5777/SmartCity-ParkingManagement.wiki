@@ -29,7 +29,7 @@ The location at the parking area is 32.777211, 35.021250.
 The location of the gate is 32.778663, 35.015757.
 I got both locations via the google maps website:
 
-![](https://postimg.org/image/5utko4vzx/)
+[![GOOGLE MAPS.jpg](https://s28.postimg.org/f1b0qbbwd/GOOGLE_MAPS.jpg)](https://postimg.org/image/s5gl303y1/)
 
 We will request the following:
 https://maps.googleapis.com/maps/api/distancematrix/json?units=imperial&origins=32.777211,35.021250&destinations=32.778663,35.015757&key=YOUR_API_KEY
