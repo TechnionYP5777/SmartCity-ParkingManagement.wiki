@@ -14,7 +14,8 @@ We will use it mainly for the design of our GUI screen, since CSS is supported b
 `jar xf jfxrt.jar com/sun/javafx/scene/control/skin/caspian/caspian.css`
 
 Using the default caspian stylesheet, you'll get design looked like this:
-![](https://postimg.org/image/sqr4ht8b1/)
+![](https://s30.postimg.org/ohmefn51t/example.png)
+
 
 
 On that stylesheet, you can add/change some properties on your own.
