@@ -19,12 +19,12 @@ All of the Parse Classes are extending the Class so they will have the specific 
 * **objectId** the ID of the tables row which the parseObject is pointing to.  
 
 ### Parking Areas
-* **parkingAreas**
+* **parkingAreas** contains a set of the parking areas that are within the Technion, will be used for managing the system.
 
 ### Management
-* **users**
-* **parkingSlots**
-* **parkingAreas**
+* **users** contains a set of the users that signed up for the system.
+* **parkingSlots** contains a set of the parking slots that are within the Technion.
+* **parkingAreas** contains a parkingAreas object that contains the parking areas within the Technion.
 
 ## The Parse Classes
 For this project we are using the Parse server to contain our database, in the server we created tables that are being used as classes in the project.
@@ -41,7 +41,7 @@ Those classes are using each other in order in various of ways as we explain her
 ### Parking Area
 * **color** each parking area has a specific color that determine who can park there.
 * **areaId** will be used as identifier of the area.
-* **parkingSlots** contains a set of the parking slots that are within the area for managing the area.
+* **parkingSlots** contains a set of the parking slots that are within the area, will be used for managing the area.
 
 ### Parking Slot
 * **name** the slot's name. Should be a unique value.
