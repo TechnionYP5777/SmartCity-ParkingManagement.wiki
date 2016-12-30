@@ -27,7 +27,7 @@ All of the Parse Classes are extending the Class so they will have the specific 
 * **parkingAreas** contains a parkingAreas object that contains the parking areas within the Technion.
 
 ## The Parse Classes
-For this project we are using the Parse server to contain our database, in the server we created tables that are being used as classes in the project.
+for this project we are using the parse server as database of our data, in the server we created tables that are being used as classes in the project.
 Those classes are using each other in order in various of ways as we explain here:
 ### User
 * **name** the name of the user
