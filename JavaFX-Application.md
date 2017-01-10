@@ -28,6 +28,4 @@ Use the following resources in order to learn more about JavaFX technology:
  
 - Switching Between Panes: [Here](http://stackoverflow.com/questions/18619394/loading-new-fxml-in-the-same-scene) is a nice approach for holding a main pane and switch scenes within it. it also had some code examples.
 
-- Using MVC pattern with JavaFX tutorials:
-1. [MVC, DI with JavaFX with 3 Classes](https://youtu.be/dPLZsc2wSKE)
-2. [JavaFX Software Tutorial: Calculator (MVC)](https://youtu.be/y1ZaBalVZic)
+- Using MVC pattern with JavaFX tutorials: [MVC, DI with JavaFX with 3 Classes](https://youtu.be/dPLZsc2wSKE), [JavaFX Software Tutorial: Calculator (MVC)](https://youtu.be/y1ZaBalVZic)
