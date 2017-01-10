@@ -27,3 +27,7 @@ Use the following resources in order to learn more about JavaFX technology:
 - Layout: it is possible to embed layouts, which can make it easier to create a layout with horizontal bar at the top and vertical sidebar, embedded to a main Border Pane (e.g.). [On this page](http://docs.oracle.com/javase/8/javafx/layout-tutorial/builtin_layouts.htm#JFXLY102) there are some of the most popular layouts in JavaFx.
  
 - Switching Between Panes: [Here](http://stackoverflow.com/questions/18619394/loading-new-fxml-in-the-same-scene) is a nice approach for holding a main pane and switch scenes within it. it also had some code examples.
+
+- Using MVC pattern with JavaFX tutorials:
+1. [MVC, DI with JavaFX with 3 Classes](https://youtu.be/dPLZsc2wSKE)
+2. [JavaFX Software Tutorial: Calculator (MVC)](https://youtu.be/y1ZaBalVZic)
