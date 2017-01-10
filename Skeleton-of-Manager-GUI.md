@@ -1,1 +1,1 @@
-![](/Users/ortroyaner/Desktop/Screen Shot 2017-01-10 at 18.32.43.png)
+![Manage GUI Sekelton](https://cloud.githubusercontent.com/assets/9674645/21814928/a3b121f2-d763-11e6-9667-1553a1ed3f04.png)
