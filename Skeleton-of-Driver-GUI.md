@@ -1,1 +1,1 @@
-![](https://s28.postimg.org/xofwfzrtp/skeleton.png)
+![](https://s30.postimg.org/rqcds9yqp/skeleteon.png)
