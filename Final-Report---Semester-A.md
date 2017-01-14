@@ -6,6 +6,7 @@ _It should be submitted as a Word file and as PDF._
 _In addition you need to submit a zip file of you code._
 
 **Submitted by: **
+
 Dani Shames
 David Cohen
 Inbal Matityahu 
@@ -18,6 +19,7 @@ Zahi Mizrahi
 
 
 **Supervised by:** 
+
 Itai Dabran 
 Zvi Listopad 
 Tom Palmy 		
