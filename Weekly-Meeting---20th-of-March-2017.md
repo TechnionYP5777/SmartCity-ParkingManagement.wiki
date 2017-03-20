@@ -27,6 +27,7 @@ Tanya also told us to about few changes for the sprints, such as:
 * Tag each commit with the issue number its related to.
 * Group review in the middle of the semester.
 * Decide on a specific percent of tests coverage and to keep the coverage above him.
+* Find a tool that will run all test on each commit.
 
 Our next meeting will take place at Taub 235, Monday 18:30.
 
