@@ -32,4 +32,4 @@ Tanya also told us to about few changes for the sprints, such as:
 Our next meeting will take place at Taub 235, Monday 18:30.
 
 TODO for Tanya:
-* Reserve the room.
+* Reserve the room for next week.
