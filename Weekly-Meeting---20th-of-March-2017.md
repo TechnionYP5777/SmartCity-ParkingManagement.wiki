@@ -33,6 +33,6 @@ Team:
 Tanya:
 * Reserve the room for next week.
 
-**Our next meeting will take place at Taub 235, Monday 18:30.**
+**Our next meeting will take place at the library (ada lovelance), Monday 13:30.**
 
 
