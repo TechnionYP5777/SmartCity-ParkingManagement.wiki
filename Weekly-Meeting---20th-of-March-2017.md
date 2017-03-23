@@ -29,6 +29,7 @@ Team:
 * Create a list of the labels we will use (include also critical, must, nice to have).
 * Wiki page for weekly reports
 * Wiki page with instructions how to run the project.
+* Look into dependency injection. Learn what it is, think if you can integrate this into your project.
 
 Tanya:
 * Reserve the room for next week.
