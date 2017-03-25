@@ -50,7 +50,3 @@ Those classes are using each other in order in various of ways as we explain her
 * **location** an object of type mapLocation which hold the location of the slot for the navigation.
 * **defaultColor** the slot's default color, we store it so we can change the color back in case the time for the change had expired.
 * **endTime** stores a Date where you need to change to color back to the default color
-
-### Destination
-* **entrance** an object of type mapLocation which hold the location of the entrance, will be used in the navigation.
-* **name** the name of the address of our destination.
