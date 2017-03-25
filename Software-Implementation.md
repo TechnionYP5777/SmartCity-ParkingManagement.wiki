@@ -14,6 +14,7 @@
 ![](http://i64.tinypic.com/2cmq813.png) 
 
 composed of the following screens:
+
 **Opening screen** - the first screen when you open the system. it will contain the logo of the project and lead to 'Main screen' .
 
 **Main screen** - The main GUI screen is the one we sees at the beginning. It will shall show a fixed map of the Technion parking areas. The manager would be able to click each area to make actions and get information about this specific area(changing color, show area statistics etc.).
