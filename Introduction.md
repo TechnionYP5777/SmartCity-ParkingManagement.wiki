@@ -1,4 +1,5 @@
 **1. Introduction**
+
 **1.1. General Project Description**
 Our project is a dynamic management system of parking inside the Technion. On each parking slot will be placed a sensor detection that will update in real time the status of the parking time. Each parking state will be composed of: color, location and status (available or busy). The  client of this system will be the Security Department of the Technion.
 Security Department of the Technion aims to maximize the occupancy of the parking spaces along the clock by dynamic distribution of the parking areas according to various stickers. The system will analyze difference statistics on the data of users and will optimize the distribution of the parking areas by colors. In this case, the user receive notification about updates and recommendations about parking usage from the systam. The unit can approve or reject the offer.
