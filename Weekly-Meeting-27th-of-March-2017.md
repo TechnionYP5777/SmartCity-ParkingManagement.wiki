@@ -8,13 +8,12 @@ Each of the team members presented the work he’s done in the past week:
      Inbal – updated all wiki pages according to the new project.
 
      Together – there were two team meetings on the last week, in which we discussed the following issues:
-               •	Discussion on relevant labels we will use in current semester.
-               •	Translated our plans to issues.
-               •	Divided the issues to three categories: Critical, Must, Nice to have.
-               •	Estimated times for each issue.
-               •	Created jar for downloading the project.
-
-
+* Discussion on relevant labels we will use in current semester.
+* Translated our plans to issues.
+* Divided the issues to three categories: Critical, Must, Nice to have.
+* Estimated times for each issue.
+* Created jar for downloading the project.
+           	
 Tanya sketched out important dates:
 
              • 	23.4-24.4 – mandatory lectures after Passover vacation. Each team will have 15 minutes to present its 
