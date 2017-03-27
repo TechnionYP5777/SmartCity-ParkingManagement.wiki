@@ -33,14 +33,11 @@ Therefore, need to delete unnecessary labels: wiki, research, help wanted, CI, D
 * **Issues **– We discussed the issues and their classification. 
 1. We added another “Nice to have” issue – alert when the parking slot and the sticker color don’t match.
 2. We will only assign issues that we are currently working on.
-
-      •	Architectural changes - 
-              o	Divide the system to modules
-              o	Optional change – add support for different languages on GUI screens.
-
-     •	Error Log – check Telegram for implementation tips from Yossi. 
-        We can also check Tanya’s implementation of the Monitor and Fault classes in the Spartan project.
-
+* **Architectural changes** - 
+1. Divide the system to modules
+2. Optional change – add support for different languages on GUI screens.
+* **Error Log** – check Telegram for implementation tips from Yossi. 
+  We can also check Tanya’s implementation of the Monitor and Fault classes in the Spartan project.
 
 **AIs for next week:**
 
