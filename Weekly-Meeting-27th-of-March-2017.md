@@ -60,8 +60,7 @@ Team:
   CodeCav is more efficient in case of partial cover.
 * CI - research two optional tools –Travis and Sonar Cube – and decide which to use. Connect with “Up and Go” for
   advice.
-* Create three Wiki pages according to Yossi’s demands on Telegram:
-1. Coding Standard
+* Create three Wiki pages according to Yossi’s demands on Telegram:1. Coding Standard
 2. Testing
 3. Install Me
       
