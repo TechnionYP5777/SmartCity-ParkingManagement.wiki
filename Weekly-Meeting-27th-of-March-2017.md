@@ -1,9 +1,12 @@
 **Monday, 27th of March 2017.**
 
 Each of the team members presented the work he’s done in the past week:
+
      Asaf – researched about dependency injection, and how it can be implemented in our project. His conclusion: there is
             no  need to use dependency injection in our project, as it won’t contribute to our goal.
+
      Inbal – updated all wiki pages according to the new project.
+
      Together – there were two team meetings on the last week, in which we discussed the following issues:
                •	Discussion on relevant labels we will use in current semester.
                •	Translated our plans to issues.
