@@ -25,8 +25,7 @@ Tanya sketched out important dates:
 
 In addition, we discussed the following issues:
 * **Labels** –
-
- We decided to use the following labels only:
+We decided to use the following labels only:
 1. A priority label for each issue: Critical, Must, Nice to have
 2. A “part of system” label: GUI, Controller (Logic), DB, Testing, Bug
 Therefore, need to delete unnecessary labels: wiki, research, help wanted, CI, Discussion, architecture 
