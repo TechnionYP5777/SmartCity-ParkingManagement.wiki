@@ -19,7 +19,7 @@ Tanya sketched out important dates:
 * **30.5** – end of milestone 1.
                        Problem: 4 out of 5 members of the team are on vacation during this week, so there is a need to
                                 reschedule (either postpone or bring it forward) this deadline.
-***4.7** – final presentation.
+* **4.7** – final presentation.
                       We will have to demonstrate that the error log works, i.e. to simulate an error and show that it is 
                       being handled.
 
