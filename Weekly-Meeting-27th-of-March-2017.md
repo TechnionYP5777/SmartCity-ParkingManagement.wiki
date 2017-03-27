@@ -30,7 +30,7 @@ In addition, we discussed the following issues:
 1. A priority label for each issue: Critical, Must, Nice to have
 2. A “part of system” label: GUI, Controller (Logic), DB, Testing, Bug
 Therefore, need to delete unnecessary labels: wiki, research, help wanted, CI, Discussion, architecture 
-* **Issues **– We discussed the issues and their classification. 
+* **Issues** – We discussed the issues and their classification. 
 1. We added another “Nice to have” issue – alert when the parking slot and the sticker color don’t match.
 2. We will only assign issues that we are currently working on.
 * **Architectural changes** - 
