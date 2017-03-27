@@ -49,23 +49,22 @@ In addition, we discussed the following issues:
 **AIs for next week:**
 
 Team:
-
-      •	Write a guide that explains how to run the jar – must be done in the upcoming days (ASAP).
-      •	Or will research Graphic presentation on GUI and will estimate a deadline for this issue. According to his
-        findings, we’ll decide if we implement it or not in the next meeting.
-      •	Wiki page with instructions on how to run the project.
-      •	Update labels according to meeting’s conclusions.
-      •	Create Wiki page for relevant labels and their explanation.
-      •	Create Wiki page for User Manual on current abilities of the system.
-      •	Code coverage – research two optional tools – ECL, CodeCav and decide which to use. Note – according to Yossi,
-        CodeCav is more efficient in case of partial cover.
-      •	CI - research two optional tools –Travis and Sonar Cube – and decide which to use. Connect with “Up and Go” for
-        advice.
-      •	Create three Wiki pages according to Yossi’s demands on Telegram:
-              o	Coding Standard
-              o	Testing
-              o	Install Me
-
+* Write a guide that explains how to run the jar – must be done in the upcoming days (ASAP).
+* Or will research Graphic presentation on GUI and will estimate a deadline for this issue. According to his
+  findings, we’ll decide if we implement it or not in the next meeting.
+* Wiki page with instructions on how to run the project.
+* Update labels according to meeting’s conclusions.
+* Create Wiki page for relevant labels and their explanation.
+* Create Wiki page for User Manual on current abilities of the system.
+* Code coverage – research two optional tools – ECL, CodeCav and decide which to use. Note – according to Yossi,
+  CodeCav is more efficient in case of partial cover.
+* CI - research two optional tools –Travis and Sonar Cube – and decide which to use. Connect with “Up and Go” for
+  advice.
+* Create three Wiki pages according to Yossi’s demands on Telegram:
+1. Coding Standard
+2. Testing
+3. Install Me
+      
 Tanya:
 * Revoke permissions for old team members.
 * Add permissions for Asaf.
