@@ -24,14 +24,12 @@ Tanya sketched out important dates:
                       being handled.
 
 In addition, we discussed the following issues:
-
-      •	Labels –
-
-                 We decided to use the following labels only:
-                      o	A priority label for each issue: Critical, Must, Nice to have
-                      o	A “part of system” label: GUI, Controller (Logic), DB, Testing, Bug
-                 Therefore, need to delete unnecessary labels: wiki, research, help wanted, CI, Discussion, architecture 
-
+* Labels –
+ We decided to use the following labels only:
+1. A priority label for each issue: Critical, Must, Nice to have
+2. A “part of system” label: GUI, Controller (Logic), DB, Testing, Bug
+Therefore, need to delete unnecessary labels: wiki, research, help wanted, CI, Discussion, architecture 
+     
       •	Issues –
 
                 We discussed the issues and their classification. 
@@ -60,7 +58,8 @@ Team:
   CodeCav is more efficient in case of partial cover.
 * CI - research two optional tools –Travis and Sonar Cube – and decide which to use. Connect with “Up and Go” for
   advice.
-* Create three Wiki pages according to Yossi’s demands on Telegram:1. Coding Standard
+* Create three Wiki pages according to Yossi’s demands on Telegram:
+1. Coding Standard
 2. Testing
 3. Install Me
       
