@@ -24,17 +24,15 @@ Tanya sketched out important dates:
                       being handled.
 
 In addition, we discussed the following issues:
-* Labels –
+* **Labels** –
+
  We decided to use the following labels only:
 1. A priority label for each issue: Critical, Must, Nice to have
 2. A “part of system” label: GUI, Controller (Logic), DB, Testing, Bug
 Therefore, need to delete unnecessary labels: wiki, research, help wanted, CI, Discussion, architecture 
-     
-      •	Issues –
-
-                We discussed the issues and their classification. 
-              o	We added another “Nice to have” issue – alert when the parking slot and the sticker color don’t match.
-              o	We will only assign issues that we are currently working on.
+* **Issues **– We discussed the issues and their classification. 
+1. We added another “Nice to have” issue – alert when the parking slot and the sticker color don’t match.
+2. We will only assign issues that we are currently working on.
 
       •	Architectural changes - 
               o	Divide the system to modules
