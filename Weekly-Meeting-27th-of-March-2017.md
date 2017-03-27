@@ -5,11 +5,11 @@ Each of the team members presented the work he’s done in the past week:
             no  need to use dependency injection in our project, as it won’t contribute to our goal.
 * Inbal – updated all wiki pages according to the new project.
 * Together – there were two team meetings on the last week, in which we discussed the following issues:
-         * Discussion on relevant labels we will use in current semester.
-         * Translated our plans to issues.
-         * Divided the issues to three categories: Critical, Must, Nice to have.
-         * Estimated times for each issue.
-         * Created jar for downloading the project.
+1. Discussion on relevant labels we will use in current semester.
+2. Translated our plans to issues.
+3. Divided the issues to three categories: Critical, Must, Nice to have.
+4. Estimated times for each issue.
+5. Created jar for downloading the project.
            	
 Tanya sketched out important dates:
 
