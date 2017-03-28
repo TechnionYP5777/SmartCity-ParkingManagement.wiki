@@ -37,7 +37,7 @@ We decided to use the following labels only:
 1. Divide the system to modules
 2. Optional change – add support for different languages on GUI screens.
 * **Error Log** – check Telegram for implementation tips from Yossi. 
-  We can also check Tanya’s implementation of the Monitor and Fault classes in the Spartan project.
+  We can also check Yossis implementation of the Monitor and Fault classes in the Spartan project.
 
 **AIs for next week:**
 
