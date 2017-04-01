@@ -7,4 +7,4 @@
    * [Labels](Labels)
 * Weekly meeting minutes
    * [20th of March](Weekly-Meeting---20th-of-March-2017)
-   * [27th of March](wiki/Weekly-Meeting-27th-of-March-2017)
+   * [27th of March](Weekly-Meeting-27th-of-March-2017)
