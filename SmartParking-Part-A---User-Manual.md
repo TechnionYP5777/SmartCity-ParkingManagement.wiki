@@ -25,7 +25,7 @@ In this area, for example, there are 10 parking slots. 7 are free and 3 are take
 In addition, after selecting an area, the "Edit..." button below the list will become enable to click on.
 After clicking it, the Area Edit Screen will appear:
 
-<img alt=open file src="https://github.com/TechnionYP5777/SmartCity-ParkingManagement/blob/master/UserManual/img/parkingArea.png" width="300">
+<img alt=open file src="https://github.com/TechnionYP5777/SmartCity-ParkingManagement/blob/master/UserManual/img/editArea.png" width="500">
 
 In this screen, it is possible to change parking slots "Sticker Color" in the specific area.
 1. Choose the amount of parking slots you want to change using the slider and or the text input beside it.
