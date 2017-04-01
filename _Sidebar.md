@@ -1,6 +1,7 @@
 * Documentation
    * [Introduction](Introduction)
    * [Installation Instruction](Installation-Instruction)
+   * [User Manual](SmartParking-Part-A---User-Manual)
 * For developers
    * [Coding-Standard](Coding-Standard)
    * [Labels](Labels)
