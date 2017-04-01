@@ -19,6 +19,8 @@ Each class must includes the author name, and the date it was created.
 It is recommended to also include a short explanation about the class purpose and when we use it. 
 [![header.png](https://s16.postimg.org/5583efvf9/header.png)](https://postimg.org/image/vqam9zxsh/)
 
+Note - Don't put emails in @author field. No one needs this clutter.
+
 ## **Warnings**
 As required in our project, we are using high resolution of warnings notification. 
 You can follow the social warnings policy of Roey Maor [here](https://github.com/TechnionYP5777/IntelliJ-Spartanizer/issues/131)
@@ -38,3 +40,7 @@ We use **CodeCov** to check our code coverage.
 We will mention that testing JavaFX applications will exclude from our goals, due to workload. Those tests Will be performed
 manually in order to check usability and integration of GUI screens.
 
+## **Comments**
+* Don't push commented out code. No one needs this clutter. No one will understand it but you.
+* If you need to push commented out code, please document by instructions on when to un-comment.
+* If you see code commented out (by anyone, including yourself) without such instructions, clean up the clutter and erase it.
