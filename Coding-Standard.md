@@ -21,6 +21,9 @@ As required in our project, we are using high resolution of warnings notificatio
 Eclipse plugin that performs automatic refactoring of Java source code, making it shorter, more efficient and more readable.
 We will use it to do the refactoring of all our code and we will not ignore his tips.
 
+You can find the newest version in this [link](https://marketplace.eclipse.org/content/spartan-refactoring-0).
+To install the version, all you need to do is drag the install label to the Eclipse.
+
 ## **Code Coverage**
 As a team, we decided that the minimum code coverage set by us is **70**%. 
 
