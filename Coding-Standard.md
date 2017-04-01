@@ -17,6 +17,7 @@ It is recommended to also include a short explanation about the class purpose an
 
 ## **Warnings**
 As required in our project, we are using high resolution of warnings notification. 
+Follow the social warnings policy of Roey Maor: [here](https://github.com/TechnionYP5777/IntelliJ-Spartanizer/issues/131)
 
 ## **Spartanizer**
 Eclipse plugin that performs automatic refactoring of Java source code, making it shorter, more efficient and more readable.
