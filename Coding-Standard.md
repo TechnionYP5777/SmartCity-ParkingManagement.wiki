@@ -10,7 +10,7 @@ According to the staff restrictions, this is the project environment:
 
 ## **Working with the CODE**
 * Use Spartainzer plugin
-* Please run **ALL ** the tests locally prior to pushing your changes. It may take some time so be ready.
+* Please run **ALL** the tests locally prior to pushing your changes. It may take some time so be ready.
 * After pushing, please monitor the build & tests running via Travis.
 
 ## **Documentation**
