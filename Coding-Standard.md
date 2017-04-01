@@ -19,3 +19,11 @@ As required in our project, we are using high resolution of warnings notificatio
 
 ## **Spartanizer**
 
+## **Code Coverage**
+As a team, we decided that the minimum code coverage set by us is **70**%. 
+
+We use **CodeCov** to check our code coverage.
+
+We will mention that testing JavaFX applications will exclude from our goals, due to workload. Those tests Will be performed
+manually in order to check usability and integration of GUI screens.
+
