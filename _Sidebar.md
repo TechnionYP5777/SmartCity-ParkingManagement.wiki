@@ -1,5 +1,5 @@
 * Documentation
-   * [Introduction](Introduction
+   * [Introduction](Introduction)
    * [Installation Instruction](Installation-Instruction)
 * For developers
    * [Coding-Standard](Coding-Standard)
