@@ -19,7 +19,7 @@ As required in our project, we are using high resolution of warnings notificatio
 
 ## **Spartanizer**
 Eclipse plugin that performs automatic refactoring of Java source code, making it shorter, more efficient and more readable.
-We will use it to do the refactoring of all our code and will not ignore itipst tips.
+We will use it to do the refactoring of all our code and we will not ignore his tips.
 
 ## **Code Coverage**
 As a team, we decided that the minimum code coverage set by us is **70**%. 
