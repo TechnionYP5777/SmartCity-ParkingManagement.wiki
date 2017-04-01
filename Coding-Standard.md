@@ -7,7 +7,11 @@ According to the staff restrictions, this is the project environment:
 * Use Eclipse Java Neon - the newest Eclipse for Java developers 
 * Use Java Language as your code base
 * Use JDK 8 - newest JDK from oracle site
+
+## **Working with the CODE**
 * Use Spartainzer plugin
+* Please run **ALL ** the tests locally prior to pushing your changes. It may take some time so be ready.
+* After pushing, please monitor the build & tests running via Travis.
 
 ## **Documentation**
 Use JavaDoc to all your classes.
