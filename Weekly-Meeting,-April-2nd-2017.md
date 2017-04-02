@@ -1,22 +1,22 @@
 **Work done in the last week**
 * Asaff - 
- * Ramping up to the project: going over the exiting code + final report from last semester.
- * Writing Wiki page of importing the code into eclips (for developers)
+* * Ramping up to the project: going over the exiting code + final report from last semester.
+* * Writing Wiki page of importing the code into eclips (for developers)
 * Inbal -
- * Clean up the code from previous semester (with Tom)
- * Labels - update the labels, match the new issues, update a wiki page about this.
- * Wiki pages: Code standard, testing
+* * Clean up the code from previous semester (with Tom)
+* * Labels - update the labels, match the new issues, update a wiki page about this.
+* * Wiki pages: Code standard, testing
 * Or - 
- * Wiki pages - user manual
- * Graphic research
- * ongoing: Cleanup DB method
+* * Wiki pages - user manual
+* * Graphic research
+* * ongoing: Cleanup DB method
 * Dani - 
- * Reading about MVN + CI
- * Research and implement Code Coverage (using codecove)
+* * Reading about MVN + CI
+* * Research and implement Code Coverage (using codecove)
 * Tom - 
- * Clean up the code from previous semester (with Inbal)
- * Research + implement CI
- * Cleaning up tests
+* * Clean up the code from previous semester (with Inbal)
+* * Research + implement CI
+* * Cleaning up tests
 
 **Graphic Presentation**
 Does the DB support the following:
