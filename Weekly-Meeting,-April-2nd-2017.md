@@ -30,6 +30,7 @@ What happens when we want to revert changes? for starters - revert all. As we go
 * Module-ing
 Start to separate the code to three separate modules: DB, Controller, GUI
 * Tanya - please schedule our presentation for the 24.4
+* Tanya - Check if Exception class should be consider in the codecov or not
 * Inbal - please save a room for Wednesday, April 19th, 0930am.
 
 **GIT tools**
