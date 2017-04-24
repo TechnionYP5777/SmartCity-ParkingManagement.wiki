@@ -2,9 +2,18 @@
    * [Introduction](Introduction)
    * [Installation Instruction](Installation-Instruction)
    * [User Manual](SmartParking-Part-A---User-Manual)
+   * [Basic System Functionalities](Basic-System-Functionalities)
+   * [Parking stickers hierarchy](Parking-stickers-hierarchy)
 * For developers
    * [Coding-Standard](Coding-Standard)
    * [Labels](Labels)
+   * [CSS](CSS)
+   * [Data Model](Data-Model)
+   * [JavaFX Application](JavaFX-Application)
+   * [Parse Server and Heroku environment](Parse-Server-and-Heroku-environment)
+   * [Skeleton of Manager GUI](Skeleton-of-Manager-GUI)
+   * [Software Implementation](Software-Implementation)
+   * [Testing](Testing)
 * Weekly meeting minutes
    * [20th of March](Weekly-Meeting---20th-of-March-2017)
    * [27th of March](Weekly-Meeting-27th-of-March-2017)
