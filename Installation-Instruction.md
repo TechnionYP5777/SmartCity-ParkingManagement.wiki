@@ -2,7 +2,7 @@
 this page will clarify how to install the project and run it in eclipse.
 
 ## Download/Clone
-Clone the project into a reposetory in your computer by running "git clone git@github.com:TechnionYP5777/SmartCity-ParkingManagement.git" or manually cloning from the website.
+Clone the project into a reposetory in your computer by running "git clone https://github.com/TechnionYP5777/SmartCity-ParkingManagement.git" or manually cloning from the website.
 
 ## Import to eclipse
 In eclipse chose File -> Import
