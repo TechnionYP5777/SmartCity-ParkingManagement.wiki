@@ -11,7 +11,7 @@ Or -     worked on the presentation
 Tom -    reaserch about logger implemetation
 
 Daniel - learn how parkingSlot and parkingAreaworks
-
+            
          learn how DBManager works
-
+            
          worked on the architectonic change - parkingArea
