@@ -4,14 +4,14 @@ Assaf -  worked on the architectonic change - to finish the DBManager.
 
 Inbal -  worked on the architectonic change - worked on the parkingSlot class.
 
-Or -     worked on the presentation
+Or -     * worked on the presentation
 
-         reaserch about using UX with javafx
+         * reaserch about using UX with javafx
 
 Tom -    reaserch about logger implemetation
 
-Daniel - learn how parkingSlot and parkingAreaworks
+Daniel - * learn how parkingSlot and parkingAreaworks
             
-         learn how DBManager works
+         * learn how DBManager works
             
-         worked on the architectonic change - parkingArea
+         * worked on the architectonic change - parkingArea
