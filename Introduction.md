@@ -2,12 +2,29 @@
 
 **1.1. General Project Description**
 
-Our project is a dynamic management system of parking inside the Technion. On each parking slot will be placed a sensor detection that will update in real time the status of the parking time. Each parking state will be composed of: color, location and status (available or busy). The  client of this system will be the Security Department of the Technion.
-Security Department of the Technion aims to maximize the occupancy of the parking spaces along the clock by dynamic distribution of the parking areas according to various stickers. The system will analyze difference statistics on the data of users and will optimize the distribution of the parking areas by colors. In this case, the user receive notification about updates and recommendations about parking usage from the systam. The unit can approve or reject the offer.
-In addition, the Security Department will get the option to manually update the classification to colors of a specific amount of parking slots in a demand parking area. The user can watch the distribution of parking slots on an area by their status and color.  
-The Security Department will maintain all drivers in the Technion, and classified them according to their sticker color. Those users will get notification when their parking slot is about to change while their sticker does not have a permission after that change.
+The parking system we use today, weather in the Technion or outside, is messy, and old. In the technion, it’s also complex and not user (or driver) friendly. This leads to frustration on both sides - the management (Technion security) and users (drivers).
+We will present a solution that will try to solve this problem from a different perspective, using known economic tools that can better help serve this goal.
 
-All the system's data will be stored in a single, shared database. The server will provide real data to the various interfaces according to their needs. Moreover, the server will be update by the various clients in real time.
+The current system, is built on hierarchy, where each parking slot has a color, and each car has a sticker, representing a color. A car can only park on slots where the car’s sticker color is same or higher in the hierarchy from the slot’s color.
+
+The solution we present, will base on a strategy that claims that a slot is worth the amount of money people will agree to pay for.
+Meaning, every parking slot will have an hourly renting price from the one hand, and  meta-data such as (distance from destiny, reviews and ranking…) from the other.
+A driver, would be able to book a parking slot in advance, leading to resolve the need of parking slot searching. The driver would be able to leave feedback on the parking slot, based on his\hers experience (was it free at time? was it accessible? is there a big tree above? and so on).
+
+
+We will focus on **two different user types**:
+* Driver- The owner of a vehicle registered to the system. The driver will be able to enter a desired destination and a range of hours, and to receive a list of relevant and free parking slots, their distance from the destination and their price. From this list he will be able to book in advance a suitable parking slot.
+* Owner - Owner of a specific parking slot or a parking area, that rents his parking slot. In the first stage, we will focus on the Technion as the sole owner of all the parking slots. In the future, we will be able to expand the model to a number of parking slots owners. As an example, every parking area in the Technion has a different owner. 
+
+**Our main goals -**
+* Given the destination chosen by the driver, showing the optimal parking slots for him, their distance from the target and their price
+* A specific parking slot reservation can be made by the driver
+* A price-distance graph will be presented to the parking slot owner, in order to analyze the data and bring the profits from the parking slot to the maximum.
+
+**A number of emphases -**
+* We want to give a special effect to the central parking slots - each parking slot will get a rank. You can refer to the rank as defined on the sticker hierarchy at the Technion which be explained below. The higher the parking’s sticker color in the hierarchy, meaning this parking slot is more desirable and closer to central areas. Therefore, she will get higher rank. According to this level will determine the basic price of the slot.
+* We want to give the parking distance from the destination a special effect - when a driver chooses a destination, in order to maximize profit for parking slots owners and encourage the driver to pay more for nearby parking, in addition to the basic price determined by the rank, we will add a factor of the distance - the smaller the distance between the parking slot and the destination, the driver will pay more, and vice versa.
+* We want to give a special effect to the drivers past experiences - each customer in the next connection to the system, will be able to rank the last parking place he parked in. The driver will be able to rate the parking slots from one star (the lowest) to five stars (the highest rating). When presenting specific parking details, all the ratings for the specific parking will be weighted and displayed on the screen to the potential customer. Thus, a social aspect was added to the project, and drivers were given the opportunity to influence the selection of other drivers.
 
 **1.2 Programming Environment**
 
