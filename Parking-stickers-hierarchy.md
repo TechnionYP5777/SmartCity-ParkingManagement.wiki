@@ -1,4 +1,6 @@
-The parking system at the Technion is built on an hierarchy. In this page, we will cover the basic methods behind it, and the hierarchy itself. 
+The parking system at the Technion is built on an hierarchy. 
+
+In our project, we will base the ranking system on the color system, to be consistent. 
 
 The main principal in this system is the hierarchy on it.
 Let's say we only have three stickers colors in the system; Red=0, Green=1, Blue=2. The lowest the representing number of the color is, the highest the color is in the hierarchy system.
