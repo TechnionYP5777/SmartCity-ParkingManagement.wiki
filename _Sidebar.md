@@ -4,6 +4,7 @@
    * [User Manual](SmartParking-Part-A---User-Manual)
    * [Basic System Functionalities](Basic-System-Functionalities)
    * [Parking stickers hierarchy](Parking-stickers-hierarchy)
+   * [Future Directions](Future-Directions)
 * For developers
    * [Coding-Standard](Coding-Standard)
    * [Labels](Labels)
