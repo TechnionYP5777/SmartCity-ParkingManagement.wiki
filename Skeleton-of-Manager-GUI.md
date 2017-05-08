@@ -1,1 +1,1 @@
-[![skeleton.png](https://s14.postimg.org/670n10bmp/skeleton.png)](https://postimg.org/image/8oce89vj1/)
+[![newSkeleton.png](https://s15.postimg.org/4yqq7beu3/new_Skeleton.png)](https://postimg.org/image/lmi89t9lj/)
