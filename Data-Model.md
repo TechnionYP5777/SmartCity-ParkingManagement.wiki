@@ -1,7 +1,7 @@
 # The Data Model
 ## Intro
 In this wiki page we will discuss about our project **data model** as you can see below:
-[![Capture.png](https://s28.postimg.org/d2get1jwt/Capture.png)](https://postimg.org/image/gytqp14w9/)
+[![data models.jpg](https://s13.postimg.org/5zjplh4c7/data_models.jpg)](https://postimg.org/image/dsaddgab7/)
 
 ## The System Classes
 For this project we will implement classes that will be using the Parse Classes.
