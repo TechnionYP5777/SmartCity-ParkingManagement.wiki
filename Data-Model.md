@@ -10,21 +10,12 @@ Those classes will be used to implement the system, those classes are:
 * **lat** will have the value of the latitude of a location.
 * **lon** will have the value of the latitude of a location.
 
-### LoginManager
-* **user** will have the User that loged in the system, for the loging in the system will check in the database if the user exists, and will save all of his values in this object.
-
 ### DBMember
-All of the Parse Classes are extending the Class so they will have the specific ParseObject that they are using
-* **parseObject** its an object of type ParseObject, with this kind of object you can save values of Parse Classes from the database and modifies the object in the table.
-* **objectId** the ID of the tables row which the parseObject is pointing to.  
+All of the Parse Classes are extending the Class so they will have the specific ParseObject that they are using.
+This class will manage all DB tables - add, remove, update
 
 ### Parking Areas
 * **parkingAreas** contains a set of the parking areas that are within the Technion, will be used for managing the system.
-
-### Management
-* **users** contains a set of the users that signed up for the system.
-* **parkingSlots** contains a set of the parking slots that are within the Technion.
-* **parkingAreas** contains a parkingAreas object that contains the parking areas within the Technion.
 
 ## The Parse Classes
 for this project we are using the parse server as database of our data, in the server we created tables that are being used as classes in the project.
