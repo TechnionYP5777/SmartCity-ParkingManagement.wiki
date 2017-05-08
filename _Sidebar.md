@@ -1,7 +1,7 @@
 * Documentation
    * [Introduction](Introduction)
    * [Installation Instruction](Installation-Instruction)
-   * [User Manual](SmartParking-Part-A---User-Manual)
+   * [Old User Manual](SmartParking-Part-A---User-Manual)
    * [Basic System Functionalities](Basic-System-Functionalities)
    * [Parking stickers hierarchy](Parking-stickers-hierarchy)
    * [Ranking](Ranking)
