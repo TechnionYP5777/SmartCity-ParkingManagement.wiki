@@ -22,3 +22,4 @@
    * [2nd of April](Weekly-Meeting,-April-2nd-2017)
    * [27 April](Weekly-Meeting,-April-27-2017)
    * [7th of May](Weekly-Meeting-7th-of-May-2017)
+   * [15th of May](Weekly-Meeting-15th-of-May-2017)
