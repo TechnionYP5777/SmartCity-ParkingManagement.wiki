@@ -40,7 +40,7 @@ Conclusion - the system should be stable!
 
 4. Or - Wednesday 12:10
 
-5. Danni - coordination with Tanya is required
+5. Dani - coordination with Tanya is required
 
 All the meetings would be held in Tanya's office -**Taub 310**
 
