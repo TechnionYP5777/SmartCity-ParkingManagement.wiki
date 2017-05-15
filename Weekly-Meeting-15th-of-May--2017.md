@@ -49,7 +49,7 @@ All the meetings would be held in Tanya's office -**Taub 310**
 
 ## **AIs for next week (for some of us two weeks):**
 
-* **Danni** - edit the Restore Password screen
+* **Dani** - edit the Restore Password screen
 
 * **Tom** - setup logger on main, start research -notification by email
 
