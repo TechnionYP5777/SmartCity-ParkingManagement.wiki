@@ -17,6 +17,7 @@ It was mentioned that Inbal,Tom and Dani are on two weeks break in two days from
 Also mentioned that **next week there will be no team meeting**.
 
 
+
 Tanya sketched out the **coming sprint presentation**-
 
 The nearest sprint was postponed to **4-5.6**
@@ -26,8 +27,6 @@ different from its regular one.
 Each group has an hour to present the project to the “customers”, and to present future ideas. At this time the “customers” will install the system according to the instructions, play with it, and give feedback.
 
 Conclusion - the system should be stable!
-
-
 
 
 **Review meetings** were arranged with Tanya:
@@ -43,6 +42,7 @@ Conclusion - the system should be stable!
 5. Dani - coordination with Tanya is required
 
 All the meetings would be held in Tanya's office -**Taub 310**
+
 
 
 
