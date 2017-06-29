@@ -42,14 +42,14 @@ For new users who have not previously signed up for the system, we'll display th
 
 By pressing the **REGISTER** button, the following screen will open:
 
-//TODO: add print screen of registration form
+<p align="center"><img src="https://s21.postimg.org/tcarq814n/registeration_Screen.png" height="400" width="300"></p>
 
 This screen should fill in the user details fully.
 
 Note - When you enter invalid data, you will receive an error message.
 
 
-//TODO: add invalid param screen
+<p align="center"><img src="https://s13.postimg.org/j27ib8ibb/resiter_Invalid_Param.png" height="400" width="300"></p>
 
 For your comfort, a few highlights:
 
@@ -64,12 +64,12 @@ For your comfort, a few highlights:
 
 When completing the form, press the **CREATE NEW ACCOUNT** button to continue using the system.
 
-//TODO: click create new account screen
+<p align="center"><img src="https://s3.postimg.org/jxobgnwlv/send_Form.png" height="400" width="300"></p>
 
 Upon completion of the registration, a confirmation e-mail will be sent to the e-mail address confirming that the system 
 has received -
 
-//TODO:add confirm email screen shot
+<p align="center"><img src="https://s12.postimg.org/7v8c1qby5/registration_Confirm.png" height="400" width="300"></p>
 
 Note - sending the email takes a few minutes.
 
@@ -88,20 +88,23 @@ By pressing the **LOG IN** button, the details will be checked and compared to t
 If the connection succeeds, it will be transferred directly to the main user screen.
 
 If the details do not match a registered customer, you will receive the following error message -
-//TODO: add invalid param screen
+
+<p align="center"><img src="https://s1.postimg.org/lp5spccgv/login_Invalid_Param.png" height="400" width="300"></p>
 
 
 ### 3. Restore password
 If a registered user forgets his password, he can click on the **Forget your password** link -
 
-//TODO: add screen forgat your pass link
+<p align="center"><img src="https://s17.postimg.org/gssbif7nj/restorelink.png" height="400" width="300"></p>
 
 And directly will be transferred to the next screen -
 
 <p align="center"><img src="https://s10.postimg.org/vvmdi2xvt/retrieve_Pass_Link.png" height="400" width="300"></p>
 
 When filling out an ID an email address entered in the registration form, the password will be sent to the user directly to his email address.
-//TODO: add screen password sent
+
+<p align="center"><img src="https://s24.postimg.org/m8vot50id/retrieve_Confirm.png" height="400" width="300"></p>
+
 Please note that sending the email takes a few minutes.
 
 ===========================================================
@@ -132,7 +135,8 @@ We will now display the different options available to a registered user -
 
 When you click the **New order** button, the next screen will open-
 
-//TODO: add new order screen
+<p align="center"><img src="https://s9.postimg.org/6mklemt5b/new_Order_Screen.png" height="400" width="500"></p>
+
 Create an order in the following steps:
 
 1. Select a destination from the list of destinations
@@ -146,12 +150,13 @@ Create an order in the following steps:
 
 First, we select a destination by choosing between the different destinations in the bar -
 
-//TODO: add bar pic
+<p align="center"><img src="https://s21.postimg.org/pvv1e6xpj/destination_Bar.png" height="400" width="500"></p>
 Note that as a default "Student House" is the destination.
 
 After filling in the required details - date and range of time, click the **Update map** button
 
-//TODO: add list of slots pic
+<p align="center"><img src="https://s21.postimg.org/cp9gbss1z/new_Order_With_Param.png" height="400" width="500"></p>
+
 The list of available parking spaces will then be displayed, and for each such parking, its price will be calculated, the distance from the chosen destination and the rating from users who have used this parking slot in the past.
 By clicking each table column, we can sort the parking slots by the criterion the column represents.
 
@@ -162,7 +167,7 @@ Note: You can zoom by using a double click on a particular area of the map or al
 After selecting the desired parking space, and his marked, press the **Order selected parking slot** button to finish the order.
 If the order has been accepted - we will return to the main user screen and the order will enter the orders list. In addition, a confirmation email will be sent to the email address entered in the customer details.
 
-//TODO:add new order on the list
+<p align="center"><img src="https://s13.postimg.org/4sbpb2con/insert_New_Order.png" height="400" width="500"></p>
 
 If there is a problem with the order - a message will be displayed indicating an error in the order process, and the user will be returned to the order creation screen to select another parking from the list.
 
@@ -206,9 +211,11 @@ The user will be able to rate parking between 1 and 5 stars when:
 
 Note - the rightest star value is 5. An appropriate message will be displayed in the star selection.
 
-<p align="center"><img src="https://s12.postimg.org/71qobzzlp/rating_Screen.png" height="300" width="500"></p>
+<p align="center"><img src="https://s21.postimg.org/dr61bfd13/image.png" height="300" width="500"></p>
 
 By clicking the **Submit** button, the rating will be sent to the system, which will weight it with all the ratings of this parking to a weighted score, and the system will redirect the user to the main user screen.
+
+<p align="center"><img src="https://s16.postimg.org/6eb89guth/image.png" height="300" width="500"></p>
 
 By clicking the **No Thanks** button, the rating screen will close, and the program will move to the main client screen. 
 Note that the user will not be able to retry and re-rank this parking space. 
