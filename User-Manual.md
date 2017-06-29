@@ -40,13 +40,14 @@ For new users who have not previously signed up for the system, we'll display th
 
 <p align="center"><img src="https://s8.postimg.org/7qv9h2kj9/register_Link.png" height="400" width="300"></p>
 
-By pressing the REGISTER button, the following screen will open:
+By pressing the **REGISTER** button, the following screen will open:
 
 //TODO: add print screen of registration form
 
 This screen should fill in the user details fully.
 
 Note - When you enter invalid data, you will receive an error message.
+
 
 //TODO: add invalid param screen
 
@@ -61,7 +62,7 @@ For your comfort, a few highlights:
 • The requested password must contain at least 6 characters.
 
 
-When completing the form, press the CREATE NEW ACCOUNT button to continue using the system.
+When completing the form, press the **CREATE NEW ACCOUNT** button to continue using the system.
 
 //TODO: click create new account screen
 
@@ -80,7 +81,7 @@ For an existing user, who was previously register, we'll how to log in-
 
 The main form shown is actually the login form. Enter the ID and password used when the user registered.
 
-By pressing the LOG IN button, the details will be checked and compared to the data in the system -
+By pressing the **LOG IN** button, the details will be checked and compared to the data in the system -
 
 <p align="center"><img src="https://s2.postimg.org/4p1l0dua1/login_Link.png" height="400" width="300"></p>
 
@@ -91,7 +92,7 @@ If the details do not match a registered customer, you will receive the followin
 
 
 ### 3. Restore password
-If a registered user forgets his password, he can click on the Forget your password link -
+If a registered user forgets his password, he can click on the **Forget your password** link -
 
 //TODO: add screen forgat your pass link
 
@@ -104,7 +105,9 @@ When filling out an ID an email address entered in the registration form, the pa
 Please note that sending the email takes a few minutes.
 
 ===========================================================
+
 We will now display the system capabilities
+
 ===========================================================
 
 ### User Main Screen
@@ -119,7 +122,7 @@ As you can see, the main user screen is divided into two main parts:
 
 Each order will contain its details - the parking ID, date and range of time of the rental, and the price of an order.
 
-At any given moment, the user can click the Log Out button to disconnect from the system.
+At any given moment, the user can click the **Log Out** button to disconnect from the system.
 
 We will now display the different options available to a registered user -
 
@@ -127,7 +130,8 @@ We will now display the different options available to a registered user -
 
 <p align="center"><img src="https://s18.postimg.org/3mm4hhypl/new_Order_Link.png" height="400" width="500"></p>
 
-When you click the New order button, the next screen will open-
+When you click the **New order** button, the next screen will open-
+
 //TODO: add new order screen
 Create an order in the following steps:
 
@@ -141,10 +145,12 @@ Create an order in the following steps:
 5. Click Order selected parking slot to finish
 
 First, we select a destination by choosing between the different destinations in the bar -
+
 //TODO: add bar pic
 Note that as a default "Student House" is the destination.
 
-After filling in the required details - date and range of time, click the Update map button
+After filling in the required details - date and range of time, click the **Update map** button
+
 //TODO: add list of slots pic
 The list of available parking spaces will then be displayed, and for each such parking, its price will be calculated, the distance from the chosen destination and the rating from users who have used this parking slot in the past.
 By clicking each table column, we can sort the parking slots by the criterion the column represents.
@@ -153,7 +159,7 @@ On the map, red pins will be displayed to mark the location of the various parki
 
 Note: You can zoom by using a double click on a particular area of the map or alternatively by the mouse wheel.
 
-After selecting the desired parking space, and his marked, press the Order selected parking slot button to finish the order.
+After selecting the desired parking space, and his marked, press the **Order selected parking slot** button to finish the order.
 If the order has been accepted - we will return to the main user screen and the order will enter the orders list. In addition, a confirmation email will be sent to the email address entered in the customer details.
 
 //TODO:add new order on the list
@@ -162,7 +168,7 @@ If there is a problem with the order - a message will be displayed indicating an
 
 A number of emphases:
 
-• The Refresh map button returns the focus of the map to its main one
+• The **Refresh map** button returns the focus of the map to its main one
 
 • An order will be made in a quarter of an hour, so the times will be rounded to the nearest quarter of hour to the desired start or end time.
 
@@ -175,7 +181,7 @@ A number of emphases:
 ### 2. Cancel exist order
 
 We can cancel a certain parking reservation, which is on a future date and time (ie one of the orders listed in the upper Orders table).
-If we mark the entry of the relevant order to cancel, and click the Cancel selected order button, the record will be deleted from the customer's orders table, and the customer will not be charged.
+If we mark the entry of the relevant order to cancel, and click the **Cancel selected order** button, the record will be deleted from the customer's orders table, and the customer will not be charged.
 
 <p align="center"><img src="https://s9.postimg.org/bd7hditu7/cancel_Order_Link.png" height="400" width="500"></p>
 
@@ -201,10 +207,12 @@ The user will be able to rate parking between 1 and 5 stars when:
 Note - the rightest star value is 5. An appropriate message will be displayed in the star selection.
 
 <p align="center"><img src="https://s12.postimg.org/71qobzzlp/rating_Screen.png" height="300" width="500"></p>
-By clicking the Submit button, the rating will be sent to the system, which will weight it with all the ratings of this parking to a weighted score, and the system will redirect the user to the main user screen.
 
-By clicking the No Thanks button, the rating screen will close, and the program will move to the main client screen. 
+By clicking the **Submit** button, the rating will be sent to the system, which will weight it with all the ratings of this parking to a weighted score, and the system will redirect the user to the main user screen.
+
+By clicking the **No Thanks** button, the rating screen will close, and the program will move to the main client screen. 
 Note that the user will not be able to retry and re-rank this parking space. 
-Note that we have given the user the ability to make an order on a past date in order to present the user with this capability of the system.
+
+**Note** that we have given the user the ability to make an order on a past date in order to present the user with this capability of the system.
 
 ### 4. View price-distance graph
