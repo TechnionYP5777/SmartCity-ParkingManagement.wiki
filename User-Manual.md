@@ -1,13 +1,15 @@
 ============================================================
 
 [![ComingSoon-construction-300x183.jpg](https://s23.postimg.org/3qywyby2j/Coming_Soon-construction-300x183.jpg)](https://postimg.org/image/5vj9zezp3/)
+TODO:
+1. update screens
+2. update link to hebrew pdf
+3. add price-distance graph
+4. update installation instructions
 
 ============================================================
 
-For a full extended guide in Hebrew click here
-**//TODO: add link**
-
-==================================================================
+For a full extended guide in Hebrew click [here](Installation-Instruction)
 
 ## Downloading & Installing
 In the project's main github page, there is a link to a jar file containing our project:
@@ -23,6 +25,7 @@ After the download is finished, there is no need to install the program, only op
 
 <img alt=open file src="https://github.com/TechnionYP5777/SmartCity-ParkingManagement/blob/master/UserManual/img/openFile.png" width="600">
 
+
 Then, the main screen should appear:
 
 <p align="center"><img src="https://s9.postimg.org/i9t8l6uv3/main_Screen.png"  height="400" width="300" ></p>
@@ -32,8 +35,7 @@ On this screen, you have three options:
 2. Login as an existing user
 3. Restore password to existing user
 
-Let's discuss each option...
-========================================================================
+## Let's discuss each option...
 
 ### 1. Registration
 For new users who have not previously signed up for the system, we'll display the registration process -
@@ -107,11 +109,8 @@ When filling out an ID an email address entered in the registration form, the pa
 
 Please note that sending the email takes a few minutes.
 
-===========================================================
 
-We will now display the system capabilities
-
-===========================================================
+## System Capabilities
 
 ### User Main Screen
 
