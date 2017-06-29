@@ -49,7 +49,7 @@ This screen should fill in the user details fully.
 Note - When you enter invalid data, you will receive an error message.
 
 
-<p align="center"><img src="https://s13.postimg.org/j27ib8ibb/resiter_Invalid_Param.png" height="400" width="300"></p>
+<p align="center"><img src="https://s13.postimg.org/j27ib8ibb/resiter_Invalid_Param.png" height="250" width="250"></p>
 
 For your comfort, a few highlights:
 
@@ -64,12 +64,12 @@ For your comfort, a few highlights:
 
 When completing the form, press the **CREATE NEW ACCOUNT** button to continue using the system.
 
-<p align="center"><img src="https://s3.postimg.org/jxobgnwlv/send_Form.png" height="400" width="300"></p>
+<p align="center"><img src="https://s3.postimg.org/jxobgnwlv/send_Form.png" height="150" width="200"></p>
 
 Upon completion of the registration, a confirmation e-mail will be sent to the e-mail address confirming that the system 
 has received -
 
-<p align="center"><img src="https://s12.postimg.org/7v8c1qby5/registration_Confirm.png" height="400" width="300"></p>
+<p align="center"><img src="https://s12.postimg.org/7v8c1qby5/registration_Confirm.png" height="200" width="300"></p>
 
 Note - sending the email takes a few minutes.
 
@@ -95,7 +95,7 @@ If the details do not match a registered customer, you will receive the followin
 ### 3. Restore password
 If a registered user forgets his password, he can click on the **Forget your password** link -
 
-<p align="center"><img src="https://s17.postimg.org/gssbif7nj/restorelink.png" height="400" width="300"></p>
+<p align="center"><img src="https://s17.postimg.org/gssbif7nj/restorelink.png" height="400" width="350"></p>
 
 And directly will be transferred to the next screen -
 
@@ -135,7 +135,7 @@ We will now display the different options available to a registered user -
 
 When you click the **New order** button, the next screen will open-
 
-<p align="center"><img src="https://s9.postimg.org/6mklemt5b/new_Order_Screen.png" height="400" width="500"></p>
+<p align="center"><img src="https://s9.postimg.org/6mklemt5b/new_Order_Screen.png" height="450" width="550"></p>
 
 Create an order in the following steps:
 
@@ -150,12 +150,12 @@ Create an order in the following steps:
 
 First, we select a destination by choosing between the different destinations in the bar -
 
-<p align="center"><img src="https://s21.postimg.org/pvv1e6xpj/destination_Bar.png" height="400" width="500"></p>
+<p align="center"><img src="https://s21.postimg.org/pvv1e6xpj/destination_Bar.png" height="50" width="300"></p>
 Note that as a default "Student House" is the destination.
 
 After filling in the required details - date and range of time, click the **Update map** button
 
-<p align="center"><img src="https://s21.postimg.org/cp9gbss1z/new_Order_With_Param.png" height="400" width="500"></p>
+<p align="center"><img src="https://s21.postimg.org/cp9gbss1z/new_Order_With_Param.png" height="450" width="550"></p>
 
 The list of available parking spaces will then be displayed, and for each such parking, its price will be calculated, the distance from the chosen destination and the rating from users who have used this parking slot in the past.
 By clicking each table column, we can sort the parking slots by the criterion the column represents.
