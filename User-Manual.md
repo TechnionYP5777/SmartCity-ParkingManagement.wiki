@@ -1,13 +1,3 @@
-============================================================
-
-[![ComingSoon-construction-300x183.jpg](https://s23.postimg.org/3qywyby2j/Coming_Soon-construction-300x183.jpg)](https://postimg.org/image/5vj9zezp3/)
-TODO:
-1. update screens
-2. update link to hebrew pdf
-3. add price-distance graph
-4. update installation instructions
-
-============================================================
 
 For a full extended guide in Hebrew click [here](https://www.docdroid.net/ZH4MkQv/user-manual.pdf.html)
 
