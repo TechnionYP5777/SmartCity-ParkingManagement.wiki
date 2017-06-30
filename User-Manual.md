@@ -9,16 +9,11 @@ TODO:
 
 ============================================================
 
-For a full extended guide in Hebrew click [here](Installation-Instruction)
+For a full extended guide in Hebrew click [here](https://www.docdroid.net/ZH4MkQv/user-manual.pdf.html)
 
 ## Downloading & Installing
-In the project's main github page, there is a link to a jar file containing our project:
-https://github.com/TechnionYP5777/SmartCity-ParkingManagement/blob/master/ParkingManagment.jar
 
-If you don't have Java Runtime Environment installed on your computer, you should install it from here:
-https://java.com/download/.
-
-For more detailed instructions click [here](Installation-Instruction)
+Please click [here](Installation-Instruction) to get detailed instructions.
 
 ## Running and Operation
 After the download is finished, there is no need to install the program, only open it (using doubleclick or right click->open):
@@ -114,7 +109,7 @@ Please note that sending the email takes a few minutes.
 
 ### User Main Screen
 
-<p align="center"><img src="https://s15.postimg.org/jld9dttp7/user_Main_Screen.png" height="400" width="500"></p>
+<p align="center"><img src="https://s21.postimg.org/9js40wwjr/image.png" height="400" width="500"></p>
 
 As you can see, the main user screen is divided into two main parts:
 
@@ -130,11 +125,11 @@ We will now display the different options available to a registered user -
 
 ### 1. Rent parking slot
 
-<p align="center"><img src="https://s18.postimg.org/3mm4hhypl/new_Order_Link.png" height="400" width="500"></p>
+<p align="center"><img src="https://s7.postimg.org/jt4fmukdn/image.png" height="400" width="500"></p>
 
 When you click the **New order** button, the next screen will open-
 
-<p align="center"><img src="https://s9.postimg.org/6mklemt5b/new_Order_Screen.png" height="450" width="550"></p>
+<p align="center"><img src="https://s16.postimg.org/k14m0w6qt/image.png" height="450" width="550"></p>
 
 Create an order in the following steps:
 
@@ -142,19 +137,19 @@ Create an order in the following steps:
 
 2. Select a date and range of time
 
-3. Click Search
+3. Click **Search parking slots**
 
 4. Select a specific parking from the list
-5. Click Order selected parking slot to finish
+5. Click **Order selected parking slot** to finish
 
 First, we select a destination by choosing between the different destinations in the bar -
 
 <p align="center"><img src="https://s21.postimg.org/pvv1e6xpj/destination_Bar.png" height="50" width="300"></p>
 Note that as a default "Student House" is the destination.
 
-After filling in the required details - date and range of time, click the **Update map** button
+After filling in the required details - date and range of time, click the **Search parking slots** button
 
-<p align="center"><img src="https://s21.postimg.org/cp9gbss1z/new_Order_With_Param.png" height="450" width="550"></p>
+<p align="center"><img src="https://s24.postimg.org/3xsn82bl1/image.png" height="450" width="550"></p>
 
 The list of available parking spaces will then be displayed, and for each such parking, its price will be calculated, the distance from the chosen destination and the rating from users who have used this parking slot in the past.
 By clicking each table column, we can sort the parking slots by the criterion the column represents.
@@ -166,13 +161,11 @@ Note: You can zoom by using a double click on a particular area of the map or al
 After selecting the desired parking space, and his marked, press the **Order selected parking slot** button to finish the order.
 If the order has been accepted - we will return to the main user screen and the order will enter the orders list. In addition, a confirmation email will be sent to the email address entered in the customer details.
 
-<p align="center"><img src="https://s13.postimg.org/4sbpb2con/insert_New_Order.png" height="400" width="500"></p>
+<p align="center"><img src="https://s9.postimg.org/qq82u7py7/image.png" height="400" width="500"></p>
 
 If there is a problem with the order - a message will be displayed indicating an error in the order process, and the user will be returned to the order creation screen to select another parking from the list.
 
 A number of emphases:
-
-• The **Refresh map** button returns the focus of the map to its main one
 
 • An order will be made in a quarter of an hour, so the times will be rounded to the nearest quarter of hour to the desired start or end time.
 
@@ -182,7 +175,31 @@ A number of emphases:
 
 • User rating is the weighting of all user ratings received on that particular parking slot. The rating ranges from 0-5 so that rating 0 means that the parking has not yet been ranked by any user. Remember that 5 is the highest rating.
 
-### 2. Cancel exist order
+### 2. View charts
+
+We will describe an additional process designed to help the user in choosing parking slot-
+
+Return to the Create Order:
+
+<p align="center"><img src="https://s10.postimg.org/5f37f0sh5/image.png" height="400" width="500"></p>
+
+By clicking the **Show price-distance chart** button, we will be presented with a graph that maps all user orders according to price-distance. This way, the user can get an idea of how much other users are willing to pay to go more or less toward their destination.
+
+<p align="center"><img src="https://s1.postimg.org/tkp1e1zi7/image.png" height="400" width="500"></p>
+
+Another graph we will show is price-rating -
+
+<p align="center"><img src="https://s7.postimg.org/lc7js6gkb/image.png" height="400" width="500"></p>
+
+
+By clicking on the **Show price-rating chart** button, we will see a graph that maps all user orders by price-rating. This way, the user can get an idea of how much other users are willing to pay to get better parking slot, based on past user experiences.
+
+<p align="center"><img src="https://s9.postimg.org/t5vxai0xb/image.png" height="400" width="500"></p>
+
+
+These metrics will provide additional information to the user and can influence his or her decision.
+
+### 3. Cancel exist order
 
 We can cancel a certain parking reservation, which is on a future date and time (ie one of the orders listed in the upper Orders table).
 If we mark the entry of the relevant order to cancel, and click the **Cancel selected order** button, the record will be deleted from the customer's orders table, and the customer will not be charged.
@@ -191,7 +208,7 @@ If we mark the entry of the relevant order to cancel, and click the **Cancel sel
 
 Important note - A parking order can not be canceled if less than 4 hours are left to its start time.
 
-### 3. Rate past slot
+### 4. Rate past slot
 When connecting, it will be checked whether there is a previous parking order that the customer has not yet rated.
 
 If so, after verifying user data, it will appear a screen requesting a rating for that specific parking location.
@@ -220,5 +237,3 @@ By clicking the **No Thanks** button, the rating screen will close, and the prog
 Note that the user will not be able to retry and re-rank this parking space. 
 
 **Note** that we have given the user the ability to make an order on a past date in order to present the user with this capability of the system.
-
-### 4. View price-distance graph
