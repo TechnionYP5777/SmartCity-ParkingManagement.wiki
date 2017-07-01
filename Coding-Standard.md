@@ -3,20 +3,19 @@
 According to the staff restrictions, this is the project environment:
 * Use Eclipse Java Neon - the newest Eclipse for Java developers 
 * Use Java Language as your code base
-* Use JDK 8 - newest JDK from oracle site
+* Use JDK 8 - newest JDK from Oracle site
 
 ## **Working with the CODE**
-* Use Spartainzer plugin
 * Please run **ALL** the tests locally prior to pushing your changes. It may take some time so be ready.
 * After pushing, please monitor the build & tests running via Travis.
 
 ## **Documentation**
 Use JavaDoc to all your classes.
-Each class must includes the author name, and the date it was created. 
+Each class must include the author name, and the date it was created. 
 It is recommended to also include a short explanation about the class purpose and when we use it. 
 [![header.png](https://s16.postimg.org/5583efvf9/header.png)](https://postimg.org/image/vqam9zxsh/)
 
-Note - Don't put emails in @author field. No one needs this clutter.
+Note - Don't put emails in the @author field. No one needs this clutter.
 
 ## **Warnings**
 As required in our project, we are using high resolution of warnings notification. 
