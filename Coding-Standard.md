@@ -21,15 +21,8 @@ Note - Don't put emails in the @author field. No one needs this clutter.
 As required in our project, we are using high resolution of warnings notification. 
 You can follow the social warnings policy of Roey Maor [here](https://github.com/TechnionYP5777/IntelliJ-Spartanizer/issues/131)
 
-## **Spartanizer**
-Eclipse plugin that performs automatic refactoring of Java source code, making it shorter, more efficient and more readable.
-We will use it to do the refactoring of all our code and we will not ignore his tips.
-
-You can find the newest version in this [link](https://marketplace.eclipse.org/content/spartan-refactoring-0).
-To install the version, all you need to do is drag the install label to the Eclipse.
-
 ## **Code Coverage**
-As a team, we decided that the minimum code coverage set by us is **70**%. 
+As a team, we decided that the minimum code coverage set by us is **75**%. 
 
 We use **CodeCov** to check our code coverage.
 
