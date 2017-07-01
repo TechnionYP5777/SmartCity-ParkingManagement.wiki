@@ -7,6 +7,7 @@
    * [Ranking](Ranking)
    * [Future Directions](Future-Directions)
 * For developers
+   * [Developer manual](Developer manual)
    * [Coding-Standard](Coding-Standard)
    * [Labels](Labels)
    * [Logger](Logger)
