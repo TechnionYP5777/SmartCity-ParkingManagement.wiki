@@ -27,14 +27,6 @@ Those classes are using each other in order in various of ways as we explain her
 * **carId** the serial number of the users car will use to identify the user
 * **email** the email of the driver, will use to communicate with the user
 
-### Parking Areas
-* **parkingAreas** contains a set of the parking areas that are within the Technion, will be used for managing the system.
-
-### Parking Area
-* **color** each parking area has a specific color that determine the centrality of the slot.
-* **areaId** will be used as identifier of the area.
-* **parkingSlots** contains a set of the parking slots that are within the area, will be used for managing the area.
-
 ### Parking Slot
 * **name** the slot's name. Should be a unique value.
 * **status** this can be either free, taken or unavailable according to the availability of the slot.
