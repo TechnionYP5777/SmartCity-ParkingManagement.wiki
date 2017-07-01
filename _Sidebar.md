@@ -9,6 +9,7 @@
 * For developers
    * [Coding-Standard](Coding-Standard)
    * [Labels](Labels)
+   * [Logger](Logger)
    * [CSS](CSS)
    * [Data Model](Data-Model)
    * [JavaFX Application](JavaFX-Application)
