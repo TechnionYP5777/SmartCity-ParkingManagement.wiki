@@ -34,7 +34,7 @@ of the code.
 
 
 ## **Code Coverage**
-As a team, we decided that the minimum code coverage set by us is **70**%. 
+As a team, we decided that the minimum code coverage set by us is **75**%. 
 
 We use **CodeCov** to check our code coverage.
 
