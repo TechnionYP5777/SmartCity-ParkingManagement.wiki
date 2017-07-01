@@ -1,7 +1,6 @@
 # Installation Instruction
-this page will clarify how to install the project and run it in eclipse.
+this page will clarify how to install the project and run it in eclipse. There is also a youtube video that make example of the instruction "https://www.youtube.com/watch?v=mEHw-NBzG5w&feature=youtu.be"
 
-## Download/Clone
 ### Step 1
 Make sure that you have java installed on or your computer. In case you dont have it, download is available either
 here: "https://www.java.com/en/download/" or
