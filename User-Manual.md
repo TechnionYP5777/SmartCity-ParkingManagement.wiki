@@ -6,12 +6,10 @@ For a full extended guide in Hebrew click [here](https://www.docdroid.net/ZH4MkQ
 Please click [here](Installation-Instruction) to get detailed instructions.
 
 ## Running and Operation
-After the download is finished, there is no need to install the program, only open it (using doubleclick or right click->open):
-
-<img alt=open file src="https://github.com/TechnionYP5777/SmartCity-ParkingManagement/blob/master/UserManual/img/openFile.png" width="600">
+After performing all installation steps, we are ready to work!
 
 
-Then, the main screen should appear:
+Now, the main screen should appear:
 
 <p align="center"><img src="https://s9.postimg.org/i9t8l6uv3/main_Screen.png"  height="400" width="300" ></p>
 
