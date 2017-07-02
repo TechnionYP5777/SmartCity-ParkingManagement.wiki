@@ -6,8 +6,12 @@ Bad: it's a shame that the installion require to do git clone.<br>
 
 ### User experience
 good:<br>
-bad: mouse cursor doesn't change to inidcate that you can push 'register' button.<br>
+bad: <br>
+mouse cursor doesn't change to inidcate that you can push 'register' button.<br>
+it would be nice if after entering user information to log in pressing Enter key will perfom log in.<br>
 
-*try to register to system - worked fine.
-*logged out and signed in again- worked fine.
-*press 'forgot my password'- the program sent my password to my mail. worked fine.
+
+*try to register to system - worked fine.<br>
+*logged out and signed in again- worked fine.<br>
+*press 'forgot my password'- the program sent my password to my mail. worked fine.<br>
+*tried to register with same id and different mail- worked fine. the system alerted that the id already exist.<br>
