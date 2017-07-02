@@ -18,6 +18,7 @@
    * [Skeleton of Manager GUI](Skeleton-of-Manager-GUI)
    * [Software Implementation](Software-Implementation)
    * [Testing](Testing)
+   * [Known Bugs](Known-Bugs)
 * Weekly meeting minutes
    * [20th of March](Weekly-Meeting---20th-of-March-2017)
    * [27th of March](Weekly-Meeting-27th-of-March-2017)
