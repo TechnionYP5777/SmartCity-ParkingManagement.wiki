@@ -7,5 +7,5 @@ Once clicking on a parking slot on the map, all the other slot disappear for a s
 This is a problem with the web view the need some time to solve.
 
 ## 24 hours frame ##
-By design, you can only make an order fo the next 24-hors frame.
-Right now, only morning to night will work, but night to morning will not.
+By design, you can only make an order in the current 24-hours frame.
+In other words, if you want to park your car from 20:00 to 08:00, you will have to make two orders: one for 20:00-24:00 and the other for the following day 00:00-08:00.
