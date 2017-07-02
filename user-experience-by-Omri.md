@@ -9,6 +9,7 @@ good:<br>
 bad: <br>
 mouse cursor doesn't change to inidcate that you can push 'register' button.<br>
 it would be nice if after entering user information to log in pressing Enter key will perfom log in.<br>
+the system shoukd support 8 digits for license plate number.<br>
 
 
 *try to register to system - worked fine.<br>
