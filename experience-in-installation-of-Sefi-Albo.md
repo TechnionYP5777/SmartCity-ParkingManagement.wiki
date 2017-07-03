@@ -19,4 +19,4 @@ day 2:
 - I noticed that parts of orders did reach history but others didnt: http://imgur.com/a/cd7ET
   opened an issue: #198
 - tried to look at the price charts: http://imgur.com/a/UZXjF , looks great.
-- 
+- ordered a new parking slot: http://imgur.com/hdiud1J
