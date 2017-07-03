@@ -20,3 +20,5 @@
   opened an issue: #198
 - tried to look at the price charts: http://imgur.com/a/UZXjF , looks great.
 - ordered a new parking slot: http://imgur.com/hdiud1J
+- tried to cancel a parking slot but got an error that you can't cancel parking slot because it's
+  too late,  http://imgur.com/v1Q5CU2.
