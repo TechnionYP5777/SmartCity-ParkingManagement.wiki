@@ -5,5 +5,15 @@ day 1:
 - opened the app: http://imgur.com/a/UZXjF
 - http://imgur.com/a/cy2xf
 - ordered a parking slot: http://imgur.com/a/gc4jX
+- I noticed a bug in #192 , the map was not working. Maybe it was because of Internet connection
+  or too many requests, but the map is working again.
+- I noticed a bug in #194 , page gets resized without a good reason. 
+- I thought there was a bug in #189 , but the User Manual says that the arrival time
+  is always in quarters.
 
 day 2:
+
+- tried to click forgot password: http://imgur.com/a/uS3ym
+- I immidiatly got an email with my password.
+- then I logged in, and got this screen: http://imgur.com/a/K4xZr
+- 
