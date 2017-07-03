@@ -18,5 +18,5 @@ day 2:
 - tried login in with incorrect password: http://imgur.com/a/GunDT
 - I noticed that parts of orders did reach history but others didnt: http://imgur.com/a/cd7ET
   opened an issue: #198
-- tried to look at the price charts: http://imgur.com/a/UZXjF
+- tried to look at the price charts: http://imgur.com/a/UZXjF , looks great.
 - 
