@@ -23,6 +23,13 @@ Let's start over, on Ubuntu!
 Again. I tried to make an order for a parking but the circle loading window is stuck for a couple of minutes now!
 ![screenshot from 2017-07-03 12 58 11](https://user-images.githubusercontent.com/15860047/27787965-64c24e3e-5fef-11e7-981c-1b7a1b3fcf91.png)
 
+I opened an Issue about it but for now, I dont have a solutuion so I cant keep testing the app.
+
+I do want to say that the gui does look really good and everything is clear even without reading the instructions,
+but it seems like the problem is with communication with the DB.
+
+The only thing i didn't test yes is the rating of past reservations...
+
 
 
 
