@@ -30,7 +30,15 @@ but it seems like the problem is with communication with the DB.
 
 The only thing i didn't test yes is the rating of past reservations...
 
+I took a friend's PC to work from there...
+and it worked even from windows.
+I dont know what made the problems on my PC, but I think you should try and figure it out.
 
+So to sum up,
+The UI is great and nice, the map is cool and all the small widgets are nice!
+everything is really clear and comfortable to use.
+
+Good Job
 
 
 
