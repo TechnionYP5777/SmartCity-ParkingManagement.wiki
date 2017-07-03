@@ -15,3 +15,6 @@ day 2:
 - tried to click forgot password: http://imgur.com/a/uS3ym
 - I immidiatly got an email with my password.
 - then I logged in, and got this screen: http://imgur.com/a/K4xZr
+- tried login in with incorrect password: http://imgur.com/a/GunDT
+- I noticed that parts of orders did reach history but others didnt: http://imgur.com/a/cd7ET
+  opened an issue: #198
