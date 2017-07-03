@@ -9,7 +9,7 @@
 
 ### User Manual
 - Went through all the (English) User Manual to prevent silly mistakes.
-    - I might still check for error handling, depends on time.
+    - I might still check for error handling, depends on time. *NO TIME*
 
 ### Logging In
 - Tried "Back to login" before registration, it works.
@@ -110,8 +110,17 @@
 - I returned to the main screen.
 
 ### Additional
+
 #### Error checks
+*NO TIME*
+
 #### Forgot password
+- Logged out and clicked "Forgot your password?"
+- Filled my ID and email and clicked "Get password".
+- I got an email:
+<p align="center">
+<img src="https://user-images.githubusercontent.com/22223943/27790865-1fc6a382-5ffb-11e7-87d0-bc6b1166564a.PNG">
+</p>
 
 ## Overall
 - Your GUI is good looking.
