@@ -9,13 +9,14 @@
 - I noticed a bug in #194 , page gets resized without a good reason. 
 - I thought there was a bug in #189 , but the User Manual says that the arrival time
   is always in quarters.
+- Overall, the app was easy to use and intuitive.
 
 # Day 2
 
 - tried to click forgot password: http://imgur.com/a/uS3ym
 - I immidiatly got an email with my password.
 - then I logged in, and got this screen: http://imgur.com/a/K4xZr
-- tried login in with incorrect password: http://imgur.com/a/GunDT
+- tried login in with incorrect password: http://imgur.com/a/GunDT , got a suitable error.
 - I noticed that parts of orders did reach history but others didnt: http://imgur.com/a/cd7ET
   opened an issue: #198
 - tried to look at the price charts: http://imgur.com/a/UZXjF , looks great.
