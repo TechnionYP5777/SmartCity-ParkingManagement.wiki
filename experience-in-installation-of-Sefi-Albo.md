@@ -2,7 +2,7 @@
 
 - installed the app (very easy install)
 - registered a user (easy registeration)
-- opened the app: http://imgur.com/a/UZXjF , http://imgur.com/a/cy2xf
+- opened the app: http://imgur.com/UXE4xpv , http://imgur.com/a/cy2xf
 - ordered a parking slot: http://imgur.com/a/gc4jX
 - I noticed a bug in #192 , the map was not working. Maybe it was because of Internet connection
   or too many requests, but the map is working again.
