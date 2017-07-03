@@ -1,4 +1,4 @@
-day 1:
+# Day 1 
 
 - installed the app
 - registered a user
@@ -10,7 +10,7 @@ day 1:
 - I thought there was a bug in #189 , but the User Manual says that the arrival time
   is always in quarters.
 
-day 2:
+# Day 2
 
 - tried to click forgot password: http://imgur.com/a/uS3ym
 - I immidiatly got an email with my password.
