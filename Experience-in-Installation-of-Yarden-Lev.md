@@ -13,11 +13,7 @@
 
 ### Logging In
 - Tried "Back to login" before registration, it works.
-- Registration as a new user: Created a new user with the following details: (password is "parking")
-<p align="center">
-<img src="https://user-images.githubusercontent.com/22223943/27770935-1625dda8-5f50-11e7-8822-d2165a11c5fb.PNG">
-</p>
-
+- Registration as a new user: Created a new user (the password is "parking").
 - Got an email:
 <p align="center">
 <img src="https://user-images.githubusercontent.com/22223943/27790467-2e60d964-5ff9-11e7-8055-477ffad0786b.PNG">
